@@ -6,8 +6,8 @@ import { Mail, ArrowRight, Copy, Check } from 'lucide-react'
 import { GitHubIcon, LinkedInIcon } from '@/components/icons'
 
 const EMAIL = 'gurkamaldhiman3002@gmail.com'
-const GITHUB = 'https://github.com/gurkamaldhiman' // TODO: update
-const LINKEDIN = 'https://linkedin.com/in/gurkamaldhiman' // TODO: update
+const GITHUB = 'https://github.com/gurkamaldhiman3002-create'
+const LINKEDIN = 'https://www.linkedin.com/in/gurkamaldhiman/'
 
 const socialLinks = [
   {
@@ -22,7 +22,7 @@ const socialLinks = [
     href: LINKEDIN,
     icon: <LinkedInIcon size={22} />,
     label: 'Connect professionally',
-    color: '#0A66C2',
+    color: '#7C3AED',
   },
   {
     name: 'Email',

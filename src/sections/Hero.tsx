@@ -1,15 +1,9 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import dynamic from 'next/dynamic'
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, Mail } from 'lucide-react'
 import { GitHubIcon, LinkedInIcon } from '@/components/icons'
-
-const GalaxyScene = dynamic(() => import('@/components/three/GalaxyScene'), {
-  ssr: false,
-  loading: () => null,
-})
 
 const words = ['Software Engineer', 'Full-Stack Developer', 'Builder']
 
@@ -64,15 +58,7 @@ const itemVariants = {
 } as const
 
 export default function Hero() {
-  const [isMobile, setIsMobile] = useState(false)
   const shouldReduceMotion = useReducedMotion()
-
-  useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth < 768)
-    check()
-    window.addEventListener('resize', check)
-    return () => window.removeEventListener('resize', check)
-  }, [])
 
   const scrollToProjects = () => {
     document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })
@@ -88,12 +74,7 @@ export default function Hero() {
       className="relative w-full min-h-screen flex items-center justify-center overflow-hidden"
       aria-label="Hero section"
     >
-      {/* Three.js Galaxy Background */}
-      <div className="absolute inset-0 z-0" aria-hidden="true">
-        <GalaxyScene isMobile={isMobile} />
-      </div>
-
-      {/* Radial gradient overlay to darken edges */}
+      {/* Radial gradient overlay to darken edges (space canvas is behind, fixed) */}
       <div
         className="absolute inset-0 z-[1]"
         style={{
@@ -213,12 +194,12 @@ export default function Hero() {
         >
           {[
             {
-              href: 'https://github.com/gurkamaldhiman', // TODO: update with real URL
+              href: 'https://github.com/gurkamaldhiman3002-create',
               icon: <GitHubIcon size={20} />,
               label: 'GitHub',
             },
             {
-              href: 'https://linkedin.com/in/gurkamaldhiman', // TODO: update with real URL
+              href: 'https://www.linkedin.com/in/gurkamaldhiman/',
               icon: <LinkedInIcon size={20} />,
               label: 'LinkedIn',
             },

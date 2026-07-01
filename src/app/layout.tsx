@@ -33,7 +33,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://gurkamal.dev', // TODO: update with your actual domain
+    // TODO: update once custom domain is purchased
+    url: 'https://gurkamaldhiman.vercel.app',
     title: 'Gurkamal Dhiman — Software Engineer',
     description:
       'Full-stack software engineer building production-grade web applications.',

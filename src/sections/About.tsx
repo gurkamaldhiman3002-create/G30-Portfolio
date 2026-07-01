@@ -177,14 +177,13 @@ export default function About() {
                   className="text-sm font-semibold text-[#E0E0FF]"
                   style={{ fontFamily: 'var(--font-body)' }}
                 >
-                  B.S. Computer Science
+                  B.S. Computer Science and Engineering
                 </p>
                 <p
                   className="text-xs text-[rgba(224,224,255,0.45)]"
                   style={{ fontFamily: 'var(--font-body)' }}
                 >
-                  {/* TODO: Add your university name */}
-                  University — Expected 2025
+                  University of Toledo — Graduated 2025
                 </p>
               </div>
             </motion.div>
